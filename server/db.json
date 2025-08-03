@@ -1,0 +1,38 @@
+{
+  "users": [
+    {
+      "_id": "lqz9f8xjk2p",
+      "name": "Demo User",
+      "email": "demo@example.com",
+      "password": "$2a$10$XFMaFSfZX5XPLl7CpD7zLOcJ2NUqRjHmDfZFYEKjwLFCuqLWMFmPK",
+      "createdAt": "2025-08-01T10:00:00.000Z",
+      "updatedAt": "2025-08-01T10:00:00.000Z"
+    }
+  ],
+  "blogs": [
+    {
+      "_id": "b1z9f8xjk2p",
+      "user": "lqz9f8xjk2p",
+      "title": "Getting Started with React",
+      "content": "React is a JavaScript library for building user interfaces. It's declarative, efficient, and flexible. In this blog post, we'll explore the basics of React and how to get started with it.\n\nReact makes it painless to create interactive UIs. Design simple views for each state in your application, and React will efficiently update and render just the right components when your data changes.\n\nTo get started with React, you need to have Node.js installed on your machine. Then, you can create a new React application using Create React App, which sets up your development environment so that you can use the latest JavaScript features, provides a nice developer experience, and optimizes your app for production.",
+      "createdAt": "2025-08-01T11:00:00.000Z",
+      "updatedAt": "2025-08-01T11:00:00.000Z"
+    },
+    {
+      "_id": "b2z9f8xjk2p",
+      "user": "lqz9f8xjk2p",
+      "title": "Introduction to Node.js",
+      "content": "Node.js is an open-source, cross-platform JavaScript runtime environment that executes JavaScript code outside a web browser. Node.js lets developers use JavaScript to write command line tools and for server-side scripting.\n\nNode.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient, perfect for data-intensive real-time applications that run across distributed devices.\n\nOne of the biggest advantages of Node.js is its package ecosystem, npm, which is the largest ecosystem of open source libraries in the world. With npm, you can find libraries, packages, and tools that you can use in your applications to solve specific problems or add functionality.",
+      "createdAt": "2025-08-02T10:30:00.000Z",
+      "updatedAt": "2025-08-02T10:30:00.000Z"
+    },
+    {
+      "_id": "b3z9f8xjk2p",
+      "user": "lqz9f8xjk2p",
+      "title": "Understanding Express.js",
+      "content": "Express.js is a minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications. It's a lightweight framework that helps you organize your web application into an MVC architecture on the server side.\n\nExpress provides a thin layer of fundamental web application features, without obscuring Node.js features that you know and love. Many popular frameworks are built on top of Express.\n\nWith Express, you can set up middlewares to respond to HTTP requests, define a routing table which is used to perform different actions based on HTTP method and URL, and dynamically render HTML pages based on passing arguments to templates.",
+      "createdAt": "2025-08-03T09:15:00.000Z",
+      "updatedAt": "2025-08-03T09:15:00.000Z"
+    }
+  ]
+}
